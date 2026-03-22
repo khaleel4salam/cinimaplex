@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Details</title>
+  <link rel="stylesheet" href="stylesheets/homepage-style.css">
+   <style>
+      body {
+        padding: 20px;
+        background-color: var(--primary-bg);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100dvh;
+      }
+
+      #movie-details {
+        background-color: var(--primary-bg);
+        border-radius: 10px;
+        box-shadow: 0 4px 10px var(--secondary-purple);
+        width: 90%;
+        max-width: 800px;
+        padding: 20px;
+        margin: 20px;
+        text-align: center;
+      }
+
+      #movie-poster {
+        max-width: 225px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      #movie-title {
+        font-size: 2rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #e6e6e6;
+      }
+
+      #movie-release-date,
+      #movie-genres {
+        font-size: 1rem;
+        margin: 5px 0;
+        color: #b3b3b3;
+      }
+
+      #movie-overview {
+        font-size: 1.1rem;
+        margin: 20px 0;
+        line-height: 1.6;
+        color: #d9d9d9;
+      }
+
+      iframe {
+        width: 85%;
+        height: 315px;
+        margin-top: 20px;
+        border: none;
+        border-radius: 5px;
+        box-shadow: 0 1px 4px var(--secondary-purple);
+      }
+
+      button {
+        background-color: var(--secondary-purple);
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-size: 1rem;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: background-color 0.3s ease;
+      }
+
+      button:hover {
+        background-color: #9c27b0;
+      }
+
+      @media (width <= 768px) {
+        #movie-poster {
+          width: 70%;
+        }
+
+        #movie-title {
+          font-size: 1.8rem;
+        }
+
+        #movie-overview {
+          font-size: 1rem;
+        }
+
+        iframe {
+          height: 250px;
+        }
+      }
+   </style>
+</head>
+<body>
+  <div id="movie-details">
+    <img id="movie-poster" src="" alt="Movie Poster">
+    
+    <h1 id="movie-title">Movie Title</h1>
+    <p id="movie-release-date">Release Date: </p>
+    <p id="movie-genres">Genres: </p>
+    <p id="movie-overview">Overview: </p>
+    <iframe id="movie-trailer" src="" frameborder="0" allowfullscreen></iframe>
+  </div>
+  <button onclick="window.history.back()">Back</button>
+  <script src="scripts/movieScript.js"></script>
+</body>
+</html>

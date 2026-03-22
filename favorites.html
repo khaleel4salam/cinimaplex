@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorites</title>
+  <link rel="stylesheet" href="stylesheets/homepage-style.css">
+  <link rel="stylesheet" href="fontawsome/css/all.css">
+  <style>
+    #favorites-feed {
+      margin: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 3.5px;
+    }
+    .movie-card{
+      margin: auto;
+    }
+    .remove-btn {
+      width: 70%;
+      font-size: smaller;
+      background-color: #ff4d4d;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .remove-btn:hover {
+      background-color: #ff3333;
+    }
+  </style>
+</head>
+<body>
+  <nav id="navbar">
+    <h2 id="logo"><a href="index.html">Cinemaplex <i class="fa fa-film"></i></a></h2>
+    <div>
+      <a href="homepage.html" class="nav-links">Home</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="feed-wrapper">
+      <h3>Your Favorites</h3>
+      <div id="favorites-feed"></div>
+    </section>
+  </main>
+
+  <script src="scripts/favoritesScript.js"></script>
+</body>
+</html>

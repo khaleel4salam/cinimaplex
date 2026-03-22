@@ -1,0 +1,77 @@
+
+*,*::before, *::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-purple : #6a0dad;
+    --secondary-purple: #7b1fa2;
+    --highlight: #d4a5f0;
+    --warning: #ff6f61;
+    --primary-text: white;
+    --secondary-text: #b3b3b3;
+}
+
+@font-face {
+    font-family: poppins;
+    src: url(../poppins/Poppins-ExtraLight.ttf);
+}
+
+body {
+    background-color: #121212;
+    color: var(--primary-text);
+    font-family: poppins;
+    padding: 5px 30px;
+}
+input {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--secondary-text);
+}
+
+button {
+    max-width: 200px;
+    background-color: var(--primary-purple);
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+button:hover {
+    background-color: var(--highlight);
+}
+
+div {
+    max-width: 600px;
+    border-radius: 5px;
+    background-color: #2e2e2e;
+    padding: 10px 20px;
+    margin: auto;
+}
+
+h1,p {
+    text-align: center;
+}
+
+span{
+    font-size: 11px;
+    margin-left: 5px;
+}
+
+label{
+    display: block;
+    margin-top: 5px;
+}
+title{
+    padding: 300px;
+}

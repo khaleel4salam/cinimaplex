@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-in</title>
+    <link rel="stylesheet" href="stylesheets/form.css">
+</head>
+<body>
+    <h1>Create An Account</h1>
+    <div>
+        <form action="#" id="sign-in-form">
+          <label for="fname">First Name</label>
+          <input title='Type your names in sentence case i.e the first letter should be in uppercase e.g "Paul" not "paul"' type="text" id="fname" name="firstname" placeholder="Enter Your Firstname..." required>
+          
+          <label for="lname">Last Name</label>
+          <input title='Type your names in sentence case i.e the first letter should be in uppercase e.g "Paul" not "paul"' type="text" id="lname" name="lastname" placeholder="Enter Your last name..." required>
+          
+          
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Create Your Username..." required>
+
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" placeholder="Enter Your Email Address..." required>
+
+          <label for="pword">Password</label>
+          <input type="password" name="password" id="create-pword" placeholder="Create Your Password..." required>
+        
+          <label for="pword">Confirm Password</label>
+          <input type="password" name="password" id="confirm-pword" placeholder="Confirm Your Password..." required>
+        
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      <p>Already have an account? <a href="log-in-page.html">Click here</a> to Log-In</p>
+
+      <script>
+        document.getElementById('sign-in-form').addEventListener('submit', (x) => {
+            x.preventDefault();
+            alert('Congratulations Your Account Has Been Created Successfully!!!');
+            window.location.href = 'homepage.html';
+        });
+      </script>
+</body>
+</html>

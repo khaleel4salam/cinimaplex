@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Cineplex</title>
+  <link rel="stylesheet" href="stylesheets/homepage-style.css">
+  <link rel="stylesheet" href="fontawsome/css/all.css">
+  <style>
+    main{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 80dvh;
+      padding-inline: 3%;
+    }
+    .about-section {
+      max-width: 500px;
+      /* background-color: var(--primary-bg); */
+      font-family: poppins;
+      border-radius: 10px;
+      padding: 20px;
+      font-size: large;
+      text-align: center;
+      line-height: 1.5;
+    }
+    button{
+      background-color: var(--secondary-purple);
+      padding: 10px 15px;
+      color: white;
+      border-radius: 10px;
+    }
+    @media (width <= 429px) {
+      .about-section {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav id="navbar">
+    <h2 id="logo"><a href="index.html">Cinemaplex <i class="fa fa-film"></i></a></h2>
+    <button onclick="window.history.back()">Back</button>
+  </nav>
+
+  <main>
+    <section class="about-section">
+      <h1>About Cinemaplex</h1>
+      <p style="text-align: justify;">Cinemaplex is a movie catalog platform where you can explore popular movies and manage your selected favorites. Our mission is to provide an smooth engaging experience for movie lovers worldwide.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinemaplex | Homepage</title>
+    <link rel="stylesheet" href="stylesheets/homepage-style.css">
+    <link rel="stylesheet" href="fontawsome/css/all.css">
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <h2 id="logo" style="font-family: poppins;"><a href="index.html">Cinemaplex <i class="fas fa-film"></i></a></h2>
+       
+        <div id="nav-links">
+            <a href="index.html" title="Home">Home</a>       
+            <a href="about.html" title="Info">About</a>
+            <a href="favorites.html" title="Favorites"><i class="fa fa-heart" style="color: red;"></i></a>
+        </div>
+
+        <button id="menu-toggle">
+            <i class="fa fa-bars"></i>
+        </button>
+    </nav>
+    
+    <!-- Search Bar -->
+    <form id="search-container">
+        <input type="search" name="search-bar" placeholder="Search for movies, animations..." id="search-bar">
+        <button type="submit" id="search-btn"><i class="fa fa-search"></i></button>
+    </form>
+
+    <!-- Movie Feed -->
+    <main>
+        <section id="movie-feed"></section>
+        <div id="loader" style="text-align:center;">Loading...</div>
+    </main>
+
+    <!-- Footer -->
+     <footer id="footer">
+        <p>&copy; 2025 Cinemaplex. All rights reserved.</p>
+        <p>Powered by <span id="company-name">Edge Solutions</span></p>
+     </footer>
+
+    <script src="scripts/homepageScript.js"></script>
+</body>
+</html>

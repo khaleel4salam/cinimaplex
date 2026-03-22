@@ -1,0 +1,104 @@
+/* General Styling */
+*, *::before, *::after, body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+#body {
+    height: 100dvh;
+    color: var(--primary-text);
+    font-family: poppins;
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0,0,0,0.8)), url(../movies-grid.jpg), linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 50%);
+}
+
+:root {
+    --primary-purple : #6a0dad;
+    --secondary-purple: #7b1fa2;
+    --highlight: #d4a5f0;
+    --warning: #ff6f61;
+    --primary-text: white;
+    --secondary-text: #b3b3b3;
+}
+
+@font-face {
+    font-family: poppins;
+    src: url(../poppins/Poppins-ExtraLight.ttf);
+}
+@font-face {
+    font-family: poppins-thin;
+    src: url(../poppins/Poppins-Thin.ttf);
+}
+
+input, textarea, select, button{
+    font: inherit;
+    border: none;
+}
+
+/* Navigation */
+#navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-inline: 20px;
+    padding-block: 5px;
+    box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.105);
+    background-color: transparent;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+#logo{
+    color: var(--primary-purple);
+    font-family: poppins-thin;
+}
+#log-in, #action-btn {
+    background-color: var(--primary-purple);
+    padding-block: 12px;
+    padding-inline: 25px;
+    border-radius: 10px;
+    border: none;
+    color: inherit;
+    margin: 20px;
+}
+#log-in:hover, #action-btn:hover {
+    background-color: var(--highlight);
+}
+#log-in {
+    margin: 10px;
+}
+
+/* Main */
+#main {
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+a, button {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.fa-film, #cinemaplex {
+    color: var(--primary-purple);
+}
+
+@media only screen and (width <= 427px) {
+    body{
+        font-size: 0.85rem;
+    }
+    h1{
+        font-size: 30px;
+    }
+}

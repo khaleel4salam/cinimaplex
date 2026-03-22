@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log-in</title>
+    <link rel="stylesheet" href="stylesheets/form.css">
+</head>
+<body>
+    <h1>Log-In To Your Account</h1>
+      <div>
+        <form action="#" id="log-in-form">
+          <label for="Username">Username</label>
+          <input type="text" name="username" id="username" class="password" placeholder="Enter Your Username..." required>
+
+          <label for="pword">Password</label>
+          <input type="password" name="password" id="password" class="password" placeholder="Enter Your Password..." required>
+        
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      <p>Do not have an account? <a href="sign-in-page.html">Click here</a> to create one</p>
+
+      <script>
+        document.getElementById('log-in-form').addEventListener('submit', (x) => {
+            x.preventDefault();
+            let userName = document.getElementById('username').value.trim();
+            
+            alert(`Welcome Back, ${userName}`);
+            window.location.href = 'homepage.html';
+        });
+      </script>
+</body>
+</html>
